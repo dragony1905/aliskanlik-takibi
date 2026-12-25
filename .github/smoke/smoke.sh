@@ -52,8 +52,12 @@ for m in re.finditer(r'<node [^>]*>', s):
   [ -n "$b" ] && adb shell input tap $b
 }
 
-# Turkish UI
-adb shell cmd locale set-app-locales $P --locales tr-TR 2>/dev/null || true
+# Turkish UI (retry until the system reports it)
+for i in 1 2 3 4 5; do
+  adb shell cmd locale set-app-locales $P --user 0 --locales tr-TR >> $OUT/steps.txt 2>&1
+  sleep 2
+  adb shell cmd locale get-app-locales $P --user 0 2>&1 | tee -a $OUT/steps.txt | grep -q tr && break
+done
 
 # 1) Empty state
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1
@@ -144,7 +148,7 @@ tapid "$P:id/habit_edit_name"; sleep 1
 adb shell input text "Yuruyus"
 dump 16-edit-typed
 shot 17-edit-typed 1
-adb shell input keyevent 4; sleep 1
+adb shell input keyevent 66; sleep 1
 tapscroll "Özel"; shot 18-goal-dialog 2
 adb shell input text 12; dump 18-goal-dialog
 adb shell input keyevent 66; sleep 1
@@ -174,7 +178,7 @@ sleep 2; adb shell cmd statusbar expand-notifications; shot 25-notification 3
 adb shell cmd statusbar collapse
 
 # English
-adb shell cmd locale set-app-locales $P --locales en-US 2>/dev/null || true
+adb shell cmd locale set-app-locales $P --user 0 --locales en-US 2>/dev/null || true
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1
 shot 26-main-en 5
 

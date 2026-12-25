@@ -10,7 +10,7 @@
     <string name="habit_edit_section_reminder">Hatırlatma</string>
     <string name="habit_edit_section_note">Not</string>
     <string name="habit_edit_freq_daily">Her gün</string>
-    <string name="habit_edit_freq_days">Belirli günler</string>
+    <string name="habit_edit_freq_days">Günler</string>
     <string name="habit_edit_freq_weekly">Haftalık</string>
     <string name="habit_edit_freq_hint_daily">Haftanın her günü planlı.</string>
     <string name="habit_edit_freq_hint_days">Sadece seçtiğin günler. Diğer günler serini bozmaz.</string>

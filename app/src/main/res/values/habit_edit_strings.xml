@@ -10,8 +10,8 @@
     <string name="habit_edit_section_goal">Daily goal</string>
     <string name="habit_edit_section_reminder">Reminder</string>
     <string name="habit_edit_section_note">Note</string>
-    <string name="habit_edit_freq_daily">Every day</string>
-    <string name="habit_edit_freq_days">Some days</string>
+    <string name="habit_edit_freq_daily">Daily</string>
+    <string name="habit_edit_freq_days">Days</string>
     <string name="habit_edit_freq_weekly">Weekly</string>
     <string name="habit_edit_freq_hint_daily">Planned for every day of the week.</string>
     <string name="habit_edit_freq_hint_days">Only on the days you pick. Other days don\'t break your streak.</string>

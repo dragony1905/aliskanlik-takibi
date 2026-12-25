@@ -831,7 +831,11 @@ class MainActivity : HabitBaseActivity(), HabitStore.Listener {
         }
         col.addView(track)
         row.addView(col)
-        val right = vertical().apply { gravity = Gravity.END }
+        val right = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.END
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+        }
         right.addView(text(15f, R.font.inter_bold).apply {
             text = pct(s.rate30)
             gravity = Gravity.END
