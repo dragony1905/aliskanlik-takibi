@@ -4,6 +4,7 @@ import android.app.AlarmManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import com.dragony.aliskanliktakibi.data.Habit
 import com.dragony.aliskanliktakibi.data.HabitFreq
 import com.dragony.aliskanliktakibi.data.HabitStats
@@ -14,8 +15,7 @@ import java.time.ZoneId
 
 /**
  * One alarm per habit, set for its next reminder time. Days the habit isn't planned, or is
- * already done, are skipped. Inexact alarms (setAndAllowWhileIdle), so no "exact alarm" permission
- * is needed; a reminder can come a few minutes late while the phone sleeps.
+ * already done, are skipped. Exact alarms where allowed, otherwise a 10 minute window.
  */
 object HabitReminders {
 
@@ -49,10 +49,17 @@ object HabitReminders {
         if (habit == null || habit.archived || !habit.remindersOn || habit.reminders.isEmpty()) return
         val at = nextTrigger(app, habit, System.currentTimeMillis()) ?: return
         val pi = pending(app, id, requestCode(id), PendingIntent.FLAG_UPDATE_CURRENT) ?: return
+        setAlarm(am, at, pi)
+    }
+
+    /** Exact when the phone allows it, otherwise within a 10 minute window. */
+    private fun setAlarm(am: AlarmManager, at: Long, pi: PendingIntent) {
+        val exact = Build.VERSION.SDK_INT < Build.VERSION_CODES.S || am.canScheduleExactAlarms()
         try {
-            am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
-        } catch (e: Exception) {
-            am.set(AlarmManager.RTC_WAKEUP, at, pi)
+            if (exact) am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
+            else am.setWindow(AlarmManager.RTC_WAKEUP, at, 10 * 60_000L, pi)
+        } catch (e: SecurityException) {
+            am.setWindow(AlarmManager.RTC_WAKEUP, at, 10 * 60_000L, pi)
         }
     }
 
@@ -74,11 +81,7 @@ object HabitReminders {
         val am = alarms(app) ?: return
         val pi = pending(app, id, snoozeCode(id), PendingIntent.FLAG_UPDATE_CURRENT) ?: return
         val at = System.currentTimeMillis() + SNOOZE_MINUTES * 60_000L
-        try {
-            am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pi)
-        } catch (e: Exception) {
-            am.set(AlarmManager.RTC_WAKEUP, at, pi)
-        }
+        setAlarm(am, at, pi)
     }
 
     /** True when a reminder for [habit] today still makes sense (planned and not done yet). */

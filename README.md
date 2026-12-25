@@ -57,7 +57,7 @@
 
 ### Hatırlatıcılar
 - Her alışkanlık için seçtiğin saatlerde bildirim (**en fazla 5** saat).
-- Bildirimde **Yaptım / +1** ve **30 dk sonra** düğmeleri.
+- Bildirimde **Yapıldı / +1** ve **30 dk sonra** düğmeleri.
 - Alışkanlığın planlı olmadığı günlerde ya da o gün zaten tamamlandıysa **hatırlatma gelmez.**
 
 ### Görünüm ve ayarlar
@@ -85,6 +85,7 @@
 |---|---|
 | Bildirim göstermek | Alışkanlık hatırlatıcıları için |
 | Açılışta başlatmak | Telefon yeniden başlayınca hatırlatıcıları geri kurmak için |
+| Tam zamanlı alarm | Hatırlatmanın seçtiğin dakikada gelmesi için (izin yoksa birkaç dakika geç gelebilir) |
 
 **İnternet, konum, rehber, mikrofon veya kamera izni yoktur.**
 
@@ -142,7 +143,7 @@ Alışkanlık Takibi, tüm uygulamaları tek yerde toplayan hepsi bir arada uygu
 
 Updates install over the old version, because every build is signed with the same key. Your habits and streaks are kept.
 
-**Permissions:** notifications (habit reminders) and run at startup (to restore reminders after a restart). No internet, location, contacts, microphone or camera.
+**Permissions:** notifications (habit reminders), run at startup (to restore reminders after a restart) and exact alarms (so a reminder comes at the minute you chose). No internet, location, contacts, microphone or camera.
 
 **Privacy:** all data stays on your phone. No internet permission, no ads, no account.
 

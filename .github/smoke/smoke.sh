@@ -32,7 +32,7 @@ tapscroll() {
   for i in 1 2 3 4 5 6; do
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
     if adb shell cat /sdcard/ui.xml | grep -qE "$1"; then tapt "$1"; return; fi
-    adb shell input swipe 160 500 160 300 400; sleep 1
+    adb shell input swipe 160 330 160 130 400; sleep 1
   done
   echo "not found: $1" >> $OUT/steps.txt
 }
