@@ -383,10 +383,13 @@ class MainActivity : HabitBaseActivity(), HabitStore.Listener {
             cell.ring.setProgress(if (v < 0f) 0f else v, animate)
             val isSel = day == selected
             cell.root.background = if (isSel) HabitGlass.card(this, 18f) else null
+            val isToday = day == LocalDate.now()
             cell.label.setTextColor(
-                if (isSel) accent else habitColor(R.attr.habit_textMuted, Color.GRAY)
+                if (isToday) accent else habitColor(R.attr.habit_textMuted, Color.GRAY)
             )
-            cell.ring.textColor = if (day == LocalDate.now()) accent else habitColor(R.attr.habit_textPrimary, Color.BLACK)
+            cell.label.typeface = habitFont(if (isToday) R.font.inter_bold else R.font.inter_semibold)
+            cell.ring.bold = isSel || isToday
+            cell.ring.textColor = habitColor(R.attr.habit_textPrimary, Color.BLACK)
             cell.root.contentDescription = if (isSel) getString(R.string.habit_selected, dayLabel(day)) else dayLabel(day)
             cell.root.isSelected = isSel
         }
@@ -730,8 +733,8 @@ class MainActivity : HabitBaseActivity(), HabitStore.Listener {
         val accent = if (icon == R.drawable.habit_ic_flame) STREAK else habitColor(R.attr.habit_accent, Color.BLUE)
         val img = ImageView(this).apply {
             setImageResource(icon)
-            imageTintList = ColorStateList.valueOf(accent)
-            background = HabitGlass.iconTile(this@MainActivity, accent, 10f)
+            imageTintList = ColorStateList.valueOf(Color.WHITE)
+            background = GradientDrawable().apply { cornerRadius = habitDpf(9f); setColor(accent) }
             setPadding(habitDp(6), habitDp(6), habitDp(6), habitDp(6))
         }
         tile.addView(img, LinearLayout.LayoutParams(habitDp(30), habitDp(30)))

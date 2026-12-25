@@ -200,8 +200,8 @@ class HabitDetailActivity : HabitBaseActivity(), HabitStore.Listener {
                 val color = if (i == 0) STREAK else habitColor(R.attr.habit_accent, Color.BLUE)
                 t.addView(ImageView(this).apply {
                     setImageResource(icons[i])
-                    imageTintList = ColorStateList.valueOf(color)
-                    background = HabitGlass.iconTile(this@HabitDetailActivity, color, 10f)
+                    imageTintList = ColorStateList.valueOf(Color.WHITE)
+                    background = GradientDrawable().apply { cornerRadius = habitDpf(9f); setColor(color) }
                     setPadding(habitDp(6), habitDp(6), habitDp(6), habitDp(6))
                 }, LinearLayout.LayoutParams(habitDp(30), habitDp(30)))
                 val v = text(22f, R.font.inter_bold).apply {
@@ -334,9 +334,9 @@ class HabitDetailActivity : HabitBaseActivity(), HabitStore.Listener {
         tileValues[2]?.text = if (locale.language == "tr") "%" + s.rate30 else "${s.rate30}%"
         tileLabels[2]?.setText(R.string.habit_detail_rate)
         if (h.target > 1) {
-            tileValues[3]?.text = s.totalCount.toString() + if (h.unit.isBlank()) "" else " " + h.unit
-            tileLabels[3]?.text = getString(R.string.habit_detail_total_count, "")
-                .trim().ifEmpty { getString(R.string.habit_detail_total) }
+            tileValues[3]?.text = s.totalCount.toString()
+            tileLabels[3]?.text = if (h.unit.isBlank()) getString(R.string.habit_detail_total_count, "").trim()
+            else getString(R.string.habit_detail_total_count, h.unit)
         } else {
             tileValues[3]?.text = s.doneDays.toString()
             tileLabels[3]?.setText(R.string.habit_detail_total)

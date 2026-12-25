@@ -116,7 +116,7 @@ class HabitCheckButton @JvmOverloads constructor(
             canvas.drawPath(path, check)
         } else {
             track.strokeWidth = stroke
-            track.color = habitAlpha(color, 0.25f)
+            track.color = habitAlpha(color, if (context.habitIsNight()) 0.42f else 0.28f)
             canvas.drawCircle(cx, cy, r, track)
             if (shown > 0f) {
                 arc.strokeWidth = stroke

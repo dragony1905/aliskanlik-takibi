@@ -2,7 +2,7 @@
 <resources>
     <string name="habit_edit_new">Yeni alışkanlık</string>
     <string name="habit_edit_edit">Alışkanlığı düzenle</string>
-    <string name="habit_edit_name_hint">ör. 10 sayfa kitap oku</string>
+    <string name="habit_edit_name_hint">ör. Kitap oku</string>
     <string name="habit_edit_name_needed">Alışkanlığa bir ad ver</string>
     <string name="habit_edit_section_icon">Simge ve renk</string>
     <string name="habit_edit_section_frequency">Ne sıklıkla</string>

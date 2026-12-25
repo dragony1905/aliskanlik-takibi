@@ -3,7 +3,7 @@
 <resources>
     <string name="habit_edit_new">New habit</string>
     <string name="habit_edit_edit">Edit habit</string>
-    <string name="habit_edit_name_hint">e.g. Read 10 pages</string>
+    <string name="habit_edit_name_hint">e.g. Read a book</string>
     <string name="habit_edit_name_needed">Give the habit a name</string>
     <string name="habit_edit_section_icon">Icon and color</string>
     <string name="habit_edit_section_frequency">How often</string>

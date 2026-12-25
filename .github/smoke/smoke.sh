@@ -27,6 +27,15 @@ for m in re.finditer(r'<node [^>]*>', s):
   echo "tap '$1' -> $b" >> $OUT/steps.txt
   [ -n "$b" ] && adb shell input tap $b
 }
+# Like tapt, but scrolls down (up to 6 times) until the text shows
+tapscroll() {
+  for i in 1 2 3 4 5 6; do
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+    if adb shell cat /sdcard/ui.xml | grep -q "$1"; then tapt "$1"; return; fi
+    adb shell input swipe 160 500 160 300 400; sleep 1
+  done
+  echo "not found: $1" >> $OUT/steps.txt
+}
 tapid() {
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
   local b
@@ -87,7 +96,7 @@ for mode in no yes; do
   dump 02-main-$mode
   adb shell input swipe 160 560 160 120 300; shot 03-main-scroll-$mode 2
   adb shell input swipe 160 200 160 600 300; sleep 1
-  tapt "İstatistik"; shot 04-stats-$mode 3
+  adb shell input tap 228 135; shot 04-stats-$mode 3
   adb shell input swipe 160 560 160 100 300; shot 05-stats2-$mode 2
   adb shell input swipe 160 560 160 100 300; shot 06-stats3-$mode 2
   adb shell am force-stop $P; sleep 1
@@ -128,7 +137,7 @@ dump 14-number-dialog
 adb shell input keyevent 66; shot 15-after-number 2
 adb shell am force-stop $P; sleep 1
 
-# 4) Editor: new habit from a template, type a name, open goal and time dialogs
+# 4) Editor: new habit, type a name, open goal and time dialogs, save
 adb shell am start -W -n $P/.ui.EditHabitActivity >> $OUT/steps.txt 2>&1
 shot 16-edit-new 4
 tapid "$P:id/habit_edit_name"; sleep 1
@@ -136,16 +145,17 @@ adb shell input text "Yuruyus"
 dump 16-edit-typed
 shot 17-edit-typed 1
 adb shell input keyevent 4; sleep 1
-tapt "Özel"; shot 18-goal-dialog 2
+tapscroll "Özel"; shot 18-goal-dialog 2
 adb shell input text 12; dump 18-goal-dialog
 adb shell input keyevent 66; sleep 1
-adb shell input swipe 160 560 160 100 300; sleep 1
-tapt "Bana hatırlat"; sleep 1
+shot 18b-goal-set 1
+tapscroll "Bana hatırlat"; sleep 1
 shot 19-edit-reminders 2
-tapt "Saat ekle"; shot 20-time-dialog 2
+tapscroll "Saat ekle"; shot 20-time-dialog 2
 adb shell input text 1830; dump 20-time-dialog
 adb shell input keyevent 66; sleep 1
-adb shell input swipe 160 560 160 100 300; shot 21-edit-bottom 2
+shot 21-edit-bottom 2
+for i in 1 2 3 4 5; do adb shell input swipe 160 150 160 600 200; done; sleep 1
 tapt "Kaydet"; sleep 2
 shot 22-after-save 2
 dump 22-after-save

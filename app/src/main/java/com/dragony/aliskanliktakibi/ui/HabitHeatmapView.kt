@@ -129,6 +129,12 @@ class HabitHeatmapView @JvmOverloads constructor(
     private var pendingClick: LocalDate? = null
 
     init {
+        // room for the ring around today's cell, so it isn't cut at the right edge
+        val pad = context.habitDp(4)
+        setPadding(pad, pad, pad, pad)
+    }
+
+    init {
         importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_YES
     }
 
