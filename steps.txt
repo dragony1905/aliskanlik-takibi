@@ -1,0 +1,92 @@
+Locales for com.dragony.aliskanliktakibi for user 0 are [tr-TR]
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.MainActivity
+TotalTime: 3169
+WaitTime: 3209
+Complete
+smoke-out/seed.json: 1 file pushed, 0 skipped. 34.5 MB/s (3075 bytes in 0.000s)
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.MainActivity
+TotalTime: 2258
+WaitTime: 2261
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.HabitDetailActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.HabitDetailActivity
+TotalTime: 2325
+WaitTime: 2340
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.SettingsActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.SettingsActivity
+TotalTime: 1658
+WaitTime: 1662
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.MainActivity
+TotalTime: 1548
+WaitTime: 1550
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.HabitDetailActivity (has extras) }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.HabitDetailActivity
+TotalTime: 1585
+WaitTime: 1590
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.SettingsActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.SettingsActivity
+TotalTime: 1472
+WaitTime: 1475
+Complete
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.MainActivity
+TotalTime: 1461
+WaitTime: 1491
+Complete
+tap 'Kitap oku. İşaretlemek|Kitap oku. Tap' -> 265 527
+tap 'Su iç. İşaretlemek|Su iç. Tap' -> 265 445
+tap 'Su iç. İşaretlemek|Su iç. Tap' -> 265 445
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.EditHabitActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.dragony.aliskanliktakibi/.ui.EditHabitActivity
+TotalTime: 1604
+WaitTime: 1608
+Complete
+tapid 'com.dragony.aliskanliktakibi:id/habit_edit_name' -> 196 186
+tap 'Özel|Custom' -> 190 429
+tap 'Tamam|OK' -> 220 342
+tap 'Bana hatırlat|Remind me' -> 260 637
+tap 'Saat ekle|Add time' -> 201 455
+tap 'Tamam|OK' -> 220 345
+tap 'Kaydet|Save' -> 259 54
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.EditHabitActivity (has extras) }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.aliskanliktakibi/.ui.EditHabitActivity
+TotalTime: 1244
+WaitTime: 1248
+Complete
+tap 'Alışkanlığı sil|Delete habit' -> 178 583
+Broadcasting: Intent { act=com.dragony.aliskanliktakibi.action.REMIND flg=0x400000 cmp=com.dragony.aliskanliktakibi/.notify.HabitReminderReceiver (has extras) }
+Broadcast completed: result=0
+Starting: Intent { cmp=com.dragony.aliskanliktakibi/.ui.MainActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.dragony.aliskanliktakibi/.ui.MainActivity
+TotalTime: 1301
+WaitTime: 1330
+Complete

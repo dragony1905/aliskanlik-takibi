@@ -1,0 +1,40 @@
+    RTC_WAKEUP #21: Alarm{e1bfbcf type 0 origWhen 1798185600000 whenElapsed 13275942 com.dragony.aliskanliktakibi}
+      tag=*walarm*:com.dragony.aliskanliktakibi.action.REMIND
+      type=RTC_WAKEUP origWhen=2026-12-25 08:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+3h36m29s363ms app_standby=-11s762ms device_idle=-- battery_saver=-6s460ms tare=-11s762ms
+      whenElapsed=+3h36m29s363ms maxWhenElapsed=+3h36m29s363ms
+      operation=PendingIntent{9bd795c: PendingIntentRecord{9cee465 com.dragony.aliskanliktakibi broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED #22: Alarm{1cc353a type 3 origWhen 14499176 whenElapsed 14499176 com.google.android.gms}
+      tag=*alarm*:CMAlarm
+--
+    RTC_WAKEUP #24: Alarm{1c595c7 type 0 origWhen 1798189200000 whenElapsed 16875942 com.dragony.aliskanliktakibi}
+      tag=*walarm*:com.dragony.aliskanliktakibi.action.REMIND
+      type=RTC_WAKEUP origWhen=2026-12-25 09:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+4h36m29s363ms app_standby=-11s783ms device_idle=-- battery_saver=-6s460ms tare=-11s783ms
+      whenElapsed=+4h36m29s363ms maxWhenElapsed=+4h36m29s363ms
+      operation=PendingIntent{3ad97f4: PendingIntentRecord{fee3b1d com.dragony.aliskanliktakibi broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC_WAKEUP #25: Alarm{3e03192 type 0 origWhen 1798192800000 whenElapsed 20475942 com.dragony.aliskanliktakibi}
+      tag=*walarm*:com.dragony.aliskanliktakibi.action.REMIND
+      type=RTC_WAKEUP origWhen=2026-12-25 10:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+5h36m29s363ms app_standby=-11s786ms device_idle=-- battery_saver=-6s460ms tare=-11s786ms
+      whenElapsed=+5h36m29s363ms maxWhenElapsed=+5h36m29s363ms
+      operation=PendingIntent{e7bc763: PendingIntentRecord{b063f60 com.dragony.aliskanliktakibi broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED_WAKEUP #26: Alarm{d386c19 type 2 origWhen 21600000 whenElapsed 21600000 com.android.providers.calendar}
+      tag=*walarm*:com.android.providers.calendar.intent.CalendarProvider2
+--
+    RTC_WAKEUP #49: Alarm{83658b4 type 0 origWhen 1798320600000 whenElapsed 148275941 com.dragony.aliskanliktakibi}
+      tag=*walarm*:com.dragony.aliskanliktakibi.action.REMIND
+      type=RTC_WAKEUP origWhen=2026-12-26 21:30:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+1d17h6m29s362ms app_standby=-11s785ms device_idle=-- battery_saver=-6s460ms tare=-11s785ms
+      whenElapsed=+1d17h6m29s362ms maxWhenElapsed=+1d17h6m29s362ms
+      operation=PendingIntent{d62ccdd: PendingIntentRecord{d6ac052 com.dragony.aliskanliktakibi broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    RTC #50: Alarm{e790f23 type 1 origWhen 1798369200000 whenElapsed 196875941 com.google.android.apps.wellbeing}
+      tag=*alarm*:com.google.android.apps.wellbeing.focusmode.growth.SCHEDULED_GROWTH_NOTIFICATION
+--
+          type=RTC_WAKEUP tag=*walarm*:com.dragony.aliskanliktakibi.action.REMIND 
+          policyWhenElapsed: requester=+3h36m29s362ms app_standby=-11s784ms device_idle=-- battery_saver=-11s784ms tare=-11s784ms
+      #2: Reason=alarm_cancelled elapsed=-1m38s308ms rtc=2026-12-25 04:21:52.330
