@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ayarlar ekranı (SettingsActivity) -->
+<resources>
+    <string name="habit_set_title">Ayarlar</string>
+
+    <string name="habit_set_section_appearance">Görünüm</string>
+    <string name="habit_set_theme_system">Sistem</string>
+    <string name="habit_set_theme_light">Açık</string>
+    <string name="habit_set_theme_dark">Koyu</string>
+    <string name="habit_set_theme_black">Düz siyah</string>
+    <string name="habit_set_theme_white">Düz beyaz</string>
+    <string name="habit_set_accent">Renk</string>
+    <string name="habit_set_accent_ocean">Okyanus</string>
+    <string name="habit_set_accent_teal">Turkuaz</string>
+    <string name="habit_set_accent_lavender">Lavanta</string>
+    <string name="habit_set_accent_rose">Gül</string>
+    <string name="habit_set_accent_sunset">Gün batımı</string>
+
+
+
+    <string name="habit_set_section_notifications">Bildirimler</string>
+    <string name="habit_set_notifications">Bildirim ayarları</string>
+    <string name="habit_set_notifications_sub">Ses, titreşim ve kilit ekranı</string>
+
+    <string name="habit_set_section_language">Dil</string>
+    <string name="habit_set_lang_system">Sistem</string>
+
+    <string name="habit_set_section_data">Veriler</string>
+    <string name="habit_set_reset">Tüm verileri sil</string>
+    <string name="habit_set_data_local">Tüm veriler sadece bu telefonda kalır.</string>
+    <string name="habit_set_reset_title">Tüm veriler silinsin mi?</string>
+    <string name="habit_set_reset_message">Tüm alışkanlıklar ve geçmişleri silinecek. Bu işlem geri alınamaz.</string>
+    <string name="habit_set_cancel">Vazgeç</string>
+    <string name="habit_set_delete">Sil</string>
+    <string name="habit_set_reset_done">Tüm veriler silindi</string>
+
+    <string name="habit_set_section_about">Hakkında</string>
+    <string name="habit_set_version">Sürüm</string>
+    <string name="habit_set_source">GitHub\'da kaynak kod</string>
+    <string name="habit_set_source_sub">Ücretsiz ve açık kaynak</string>
+    <string name="habit_set_open_failed">Bu ekran açılamadı</string>
+    <string name="habit_set_backup">Dosyaya yedekle</string>
+    <string name="habit_set_backup_sub">Alışkanlıkları ve geçmişi JSON dosyası olarak kaydet</string>
+    <string name="habit_set_backup_done">Yedek kaydedildi</string>
+    <string name="habit_set_backup_failed">Yedek kaydedilemedi</string>
+    <string name="habit_set_restore">Yedekten geri yükle</string>
+    <string name="habit_set_restore_sub">Mevcut alışkanlıkların yerine geçer</string>
+    <string name="habit_set_restore_title">Bu yedek geri yüklensin mi?</string>
+    <string name="habit_set_restore_message">Mevcut alışkanlıkların ve geçmişin yedektekilerle değiştirilecek.</string>
+    <string name="habit_set_restore_done">Yedek geri yüklendi</string>
+    <string name="habit_set_restore_failed">Bu dosya geçerli bir yedek değil</string>
+</resources>

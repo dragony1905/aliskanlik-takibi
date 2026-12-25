@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Habit (Focus) theme. Light/dark comes from values / values-night colors. At runtime
+         HabitTheme.apply() adds one accent overlay (ThemeOverlay.Habit.Ocean ...) and, for the plain
+         modes, ThemeOverlay.Habit.Black / .White. -->
+    <style name="Theme.Habit" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/habit_acc_ocean</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_ocean_2</item>
+        <item name="colorOnSecondary">@color/habit_white</item>
+        <item name="android:colorBackground">@color/habit_surface</item>
+        <item name="colorSurface">@color/habit_surface</item>
+        <item name="colorOnSurface">@color/habit_on_surface</item>
+        <item name="colorOnBackground">@color/habit_on_surface</item>
+        <item name="android:textColorPrimary">@color/habit_text_primary</item>
+        <item name="android:textColorSecondary">@color/habit_text_muted</item>
+        <item name="android:textColorHint">@color/habit_text_muted</item>
+
+        <item name="habit_glassFill">@color/habit_glass_fill</item>
+        <item name="habit_glassStroke">@color/habit_glass_stroke</item>
+        <item name="habit_glassSheen">@color/habit_glass_sheen</item>
+        <item name="habit_glassPressed">@color/habit_glass_pressed</item>
+        <item name="habit_trackFill">@color/habit_track_fill</item>
+        <item name="habit_thumbFill">@color/habit_thumb_fill</item>
+        <item name="habit_textPrimary">@color/habit_text_primary</item>
+        <item name="habit_textMuted">@color/habit_text_muted</item>
+        <item name="habit_accent">@color/habit_acc_ocean</item>
+        <item name="habit_accent2">@color/habit_acc_ocean_2</item>
+        <item name="habit_blob1">@color/habit_acc_ocean_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_ocean_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_ocean_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_ocean_blob_4</item>
+        <item name="habit_showBlobs">true</item>
+
+        <!-- Inter everywhere -->
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+
+        <!-- Edge-to-edge: soft gradient window, transparent system bars -->
+        <item name="android:windowBackground">@drawable/habit_bg_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/habit_light_bars</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/habit_light_bars</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <!-- ===================== Accent overlays ===================== -->
+    <style name="ThemeOverlay.Habit.Ocean" parent="">
+        <item name="colorPrimary">@color/habit_acc_ocean</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_ocean_2</item>
+        <item name="habit_accent">@color/habit_acc_ocean</item>
+        <item name="habit_accent2">@color/habit_acc_ocean_2</item>
+        <item name="habit_blob1">@color/habit_acc_ocean_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_ocean_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_ocean_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_ocean_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Habit.Teal" parent="">
+        <item name="colorPrimary">@color/habit_acc_teal</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_teal_2</item>
+        <item name="habit_accent">@color/habit_acc_teal</item>
+        <item name="habit_accent2">@color/habit_acc_teal_2</item>
+        <item name="habit_blob1">@color/habit_acc_teal_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_teal_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_teal_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_teal_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Habit.Lavender" parent="">
+        <item name="colorPrimary">@color/habit_acc_lavender</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_lavender_2</item>
+        <item name="habit_accent">@color/habit_acc_lavender</item>
+        <item name="habit_accent2">@color/habit_acc_lavender_2</item>
+        <item name="habit_blob1">@color/habit_acc_lavender_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_lavender_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_lavender_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_lavender_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Habit.Rose" parent="">
+        <item name="colorPrimary">@color/habit_acc_rose</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_rose_2</item>
+        <item name="habit_accent">@color/habit_acc_rose</item>
+        <item name="habit_accent2">@color/habit_acc_rose_2</item>
+        <item name="habit_blob1">@color/habit_acc_rose_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_rose_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_rose_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_rose_blob_4</item>
+    </style>
+
+    <style name="ThemeOverlay.Habit.Sunset" parent="">
+        <item name="colorPrimary">@color/habit_acc_sunset</item>
+        <item name="colorOnPrimary">@color/habit_white</item>
+        <item name="colorSecondary">@color/habit_acc_sunset_2</item>
+        <item name="habit_accent">@color/habit_acc_sunset</item>
+        <item name="habit_accent2">@color/habit_acc_sunset_2</item>
+        <item name="habit_blob1">@color/habit_acc_sunset_blob_1</item>
+        <item name="habit_blob2">@color/habit_acc_sunset_blob_2</item>
+        <item name="habit_blob3">@color/habit_acc_sunset_blob_3</item>
+        <item name="habit_blob4">@color/habit_acc_sunset_blob_4</item>
+    </style>
+
+    <!-- Pure black: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Habit.Black" parent="">
+        <item name="android:windowBackground">@color/habit_plain_black_window</item>
+        <item name="android:colorBackground">@color/habit_plain_black_window</item>
+        <item name="colorSurface">@color/habit_plain_black_window</item>
+        <item name="colorOnSurface">@color/habit_plain_black_text</item>
+        <item name="colorOnBackground">@color/habit_plain_black_text</item>
+        <item name="android:textColorPrimary">@color/habit_plain_black_text</item>
+        <item name="android:textColorSecondary">@color/habit_plain_black_muted</item>
+        <item name="android:textColorHint">@color/habit_plain_black_muted</item>
+        <item name="habit_glassFill">@color/habit_plain_black_card</item>
+        <item name="habit_glassStroke">@color/habit_plain_black_stroke</item>
+        <item name="habit_glassSheen">@color/habit_transparent</item>
+        <item name="habit_glassPressed">@color/habit_plain_black_pressed</item>
+        <item name="habit_trackFill">@color/habit_plain_black_track</item>
+        <item name="habit_thumbFill">@color/habit_plain_black_thumb</item>
+        <item name="habit_textPrimary">@color/habit_plain_black_text</item>
+        <item name="habit_textMuted">@color/habit_plain_black_muted</item>
+        <item name="habit_blob1">@color/habit_transparent</item>
+        <item name="habit_blob2">@color/habit_transparent</item>
+        <item name="habit_blob3">@color/habit_transparent</item>
+        <item name="habit_blob4">@color/habit_transparent</item>
+        <item name="habit_showBlobs">false</item>
+    </style>
+
+    <!-- Pure white: solid background, opaque cards, no blobs -->
+    <style name="ThemeOverlay.Habit.White" parent="">
+        <item name="android:windowBackground">@color/habit_plain_white_window</item>
+        <item name="android:colorBackground">@color/habit_plain_white_window</item>
+        <item name="colorSurface">@color/habit_plain_white_window</item>
+        <item name="colorOnSurface">@color/habit_plain_white_text</item>
+        <item name="colorOnBackground">@color/habit_plain_white_text</item>
+        <item name="android:textColorPrimary">@color/habit_plain_white_text</item>
+        <item name="android:textColorSecondary">@color/habit_plain_white_muted</item>
+        <item name="android:textColorHint">@color/habit_plain_white_muted</item>
+        <item name="habit_glassFill">@color/habit_plain_white_card</item>
+        <item name="habit_glassStroke">@color/habit_plain_white_stroke</item>
+        <item name="habit_glassSheen">@color/habit_transparent</item>
+        <item name="habit_glassPressed">@color/habit_plain_white_pressed</item>
+        <item name="habit_trackFill">@color/habit_plain_white_track</item>
+        <item name="habit_thumbFill">@color/habit_plain_white_thumb</item>
+        <item name="habit_textPrimary">@color/habit_plain_white_text</item>
+        <item name="habit_textMuted">@color/habit_plain_white_muted</item>
+        <item name="habit_blob1">@color/habit_transparent</item>
+        <item name="habit_blob2">@color/habit_transparent</item>
+        <item name="habit_blob3">@color/habit_transparent</item>
+        <item name="habit_blob4">@color/habit_transparent</item>
+        <item name="habit_showBlobs">false</item>
+    </style>
+
+    <!-- ===================== Text styles (Inter) ===================== -->
+    <style name="Habit.Text" parent="">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">?attr/habit_textPrimary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+    <style name="Habit.Text.LargeTitle">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Habit.Text.Section">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/habit_textMuted</item>
+    </style>
+    <style name="Habit.Text.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="Habit.Text.Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Habit.Text.Muted">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">?attr/habit_textMuted</item>
+    </style>
+    <style name="Habit.Text.Counter">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:fontFeatureSettings">tnum</item>
+    </style>
+
+    <!-- Glass card container; the background is set from code (HabitGlass.card) -->
+    <style name="Habit.Card" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+    </style>
+
+</resources>

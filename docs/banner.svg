@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Alışkanlık Takibi — Küçük adımlar, büyük seriler.">
+  <title>Alışkanlık Takibi</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#042624"/>
+      <stop offset="0.55" stop-color="#06393A"/>
+      <stop offset="1" stop-color="#0B2B45"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="20"/>
+      <feOffset dy="16"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="cardShadow" x="-30%" y="-40%" width="160%" height="190%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="glassStrong" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="row" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.60"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <clipPath id="phoneClip">
+      <rect x="846" y="44" width="292" height="482" rx="48"/>
+    </clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="560" rx="44" fill="url(#bg)"/>
+
+  <!-- soft color blobs -->
+  <g filter="url(#blur)">
+    <circle cx="170" cy="110" r="200" fill="#14B8A6" opacity="0.80"/>
+    <circle cx="520" cy="560" r="190" fill="#10B981" opacity="0.55"/>
+    <circle cx="1010" cy="100" r="210" fill="#06B6D4" opacity="0.65"/>
+    <circle cx="1190" cy="500" r="170" fill="#22C55E" opacity="0.50"/>
+    <circle cx="720" cy="270" r="130" fill="#2DD4BF" opacity="0.28"/>
+  </g>
+
+  <!-- ===== left: text ===== -->
+  <!-- app icon tile -->
+  <g filter="url(#cardShadow)">
+    <rect x="96" y="76" width="108" height="108" rx="30" fill="url(#accent)"/>
+  </g>
+  <path d="M126 76 H174 C191 76 204 89 204 106 V118 C168 108 130 114 96 124 V106 C96 89 109 76 126 76 Z" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="96.75" y="76.75" width="106.5" height="106.5" rx="29.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g transform="translate(150 130)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="30" stroke-opacity="0.35" stroke-width="7"/>
+    <path d="M0 -30 A30 30 0 1 1 -28.2 -10.3" stroke-width="7"/>
+    <path d="M-12 1 L-3 10 L14 -8" stroke-width="7.5"/>
+  </g>
+
+  <text x="92" y="276" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">Alışkanlık Takibi</text>
+  <text x="94" y="328" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Küçük adımlar, büyük seriler.</text>
+  <text x="94" y="366" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#FFFFFF" fill-opacity="0.72">Tek dokunuş · seriler · ısı haritası · hatırlatıcılar</text>
+
+  <!-- feature chips -->
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">
+    <rect x="94" y="398" width="160" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="174" y="425" text-anchor="middle">Tek dokunuş</text>
+    <rect x="266" y="398" width="150" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="341" y="425" text-anchor="middle">Seri takibi</text>
+    <rect x="428" y="398" width="146" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="501" y="425" text-anchor="middle">Reklam yok</text>
+  </g>
+
+  <rect x="94" y="456" width="480" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="118" cy="477" r="6" fill="#5EEAD4"/>
+  <text x="134" y="484" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Habit Tracker · Android · Türkçe / English</text>
+
+  <!-- ===== right: glass phone ===== -->
+  <g filter="url(#shadow)">
+    <rect x="846" y="44" width="292" height="482" rx="48" fill="url(#glass)"/>
+  </g>
+  <g clip-path="url(#phoneClip)">
+    <path d="M846 44 H1138 V170 C1060 146 940 176 846 162 Z" fill="url(#sheen)" opacity="0.50"/>
+  </g>
+  <rect x="846.75" y="44.75" width="290.5" height="480.5" rx="47.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <!-- speaker -->
+  <rect x="962" y="60" width="60" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- header -->
+  <text x="868" y="106" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">Bugün</text>
+  <text x="869" y="124" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">2 / 5 tamamlandı</text>
+  <circle cx="1100" cy="106" r="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="5"/>
+  <path d="M1100.0 90.0 A16 16 0 0 1 1109.4 118.9" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round"/>
+  <!-- week strip -->
+  <g font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="868" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="884" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">P</text>
+    <text x="884" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">21</text>
+    <circle cx="884" cy="190" r="2.5" fill="#5EEAD4"/>
+    <rect x="904" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="920" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">S</text>
+    <text x="920" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">22</text>
+    <circle cx="920" cy="190" r="2.5" fill="#5EEAD4"/>
+    <rect x="940" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="956" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">Ç</text>
+    <text x="956" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">23</text>
+    <circle cx="956" cy="190" r="2.5" fill="#5EEAD4"/>
+    <rect x="976" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="992" y="155" font-size="10" font-weight="600" fill="#0F766E">P</text>
+    <text x="992" y="174" font-size="14" font-weight="700" fill="#0F766E">24</text>
+    <rect x="1012" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="1028" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">C</text>
+    <text x="1028" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">25</text>
+    <rect x="1048" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="1064" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">C</text>
+    <text x="1064" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">26</text>
+    <rect x="1084" y="138" width="32" height="46" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="1100" y="155" font-size="10" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">P</text>
+    <text x="1100" y="174" font-size="14" font-weight="600" fill="#FFFFFF" fill-opacity="0.65">27</text>
+  </g>
+  <!-- habit rows -->
+  <rect x="862" y="202" width="260" height="54" rx="20" fill="url(#row)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="890" cy="229" r="17" fill="#06B6D4" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="890" y="235" text-anchor="middle" font-size="17" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">💧</text>
+  <text x="918" y="226" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Su iç</text>
+  <text x="918" y="244" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">5 / 8 bardak</text>
+  <circle cx="1094" cy="229" r="13" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="4"/>
+  <path d="M1094.0 216.0 A13 13 0 1 1 1084.8 238.2" fill="none" stroke="#5EEAD4" stroke-width="4" stroke-linecap="round"/>
+  <text x="1094" y="233" text-anchor="middle" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">+1</text>
+  <rect x="862" y="264" width="260" height="54" rx="20" fill="url(#row)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="890" cy="291" r="17" fill="#6366F1" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="890" y="297" text-anchor="middle" font-size="17" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">📚</text>
+  <text x="918" y="288" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Kitap oku</text>
+  <text x="918" y="306" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">12 gün seri</text>
+  <circle cx="1094" cy="291" r="15" fill="url(#accent)"/>
+  <circle cx="1094" cy="291" r="14.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M1088 291 L1092.5 295.5 L1100.5 286.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="862" y="326" width="260" height="54" rx="20" fill="url(#row)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="890" cy="353" r="17" fill="#8B5CF6" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="890" y="359" text-anchor="middle" font-size="17" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">🧘</text>
+  <text x="918" y="350" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Meditasyon</text>
+  <text x="918" y="368" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">7 gün seri</text>
+  <circle cx="1094" cy="353" r="15" fill="url(#accent)"/>
+  <circle cx="1094" cy="353" r="14.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M1088 353 L1092.5 357.5 L1100.5 348.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="862" y="388" width="260" height="54" rx="20" fill="url(#row)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="890" cy="415" r="17" fill="#EF4444" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="890" y="421" text-anchor="middle" font-size="17" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">💪</text>
+  <text x="918" y="412" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Spor</text>
+  <text x="918" y="430" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">Bu hafta 2 / 3</text>
+  <circle cx="1094" cy="415" r="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="862" y="450" width="260" height="54" rx="20" fill="url(#row)" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="890" cy="477" r="17" fill="#6366F1" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="890" y="483" text-anchor="middle" font-size="17" font-family="'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif">🌙</text>
+  <text x="918" y="474" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Erken uyu</text>
+  <text x="918" y="492" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#FFFFFF" fill-opacity="0.70">Hatırlatıcı 23:00</text>
+  <circle cx="1094" cy="477" r="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+  <!-- floating streak chip -->
+  <g filter="url(#cardShadow)">
+    <rect x="1084" y="22" width="164" height="50" rx="25" fill="url(#glassStrong)"/>
+  </g>
+  <rect x="1084.75" y="22.75" width="162.5" height="48.5" rx="24.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <path d="M1112 33 C1119 41 1124 46 1124 54 A10 10 0 0 1 1104 54 C1104 48 1107 45 1110 41 C1110 46 1112 48 1114 48 C1115 43 1114 38 1112 33 Z" fill="url(#flame)"/>
+  <text x="1132" y="53" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">12 gün seri</text>
+  <!-- floating heat map card -->
+  <g filter="url(#cardShadow)">
+    <rect x="612" y="364" width="222" height="164" rx="26" fill="url(#glassStrong)"/>
+  </g>
+  <rect x="612.75" y="364.75" width="220.5" height="162.5" rx="25.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <text x="634" y="394" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" fill-opacity="0.80">Son 12 hafta</text>
+  <text x="812" y="394" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#5EEAD4">%86</text>
+  <g>
+    <rect x="634" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.58"/>
+    <rect x="634" y="421" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="634" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.67"/>
+    <rect x="634" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.47"/>
+    <rect x="634" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.46"/>
+    <rect x="634" y="481" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="634" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.63"/>
+    <rect x="649" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.52"/>
+    <rect x="649" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.73"/>
+    <rect x="649" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.71"/>
+    <rect x="649" y="451" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="649" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.83"/>
+    <rect x="649" y="481" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="649" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.6"/>
+    <rect x="664" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.56"/>
+    <rect x="664" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.76"/>
+    <rect x="664" y="436" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="664" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.51"/>
+    <rect x="664" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.77"/>
+    <rect x="664" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.62"/>
+    <rect x="664" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.68"/>
+    <rect x="679" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.84"/>
+    <rect x="679" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.61"/>
+    <rect x="679" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.73"/>
+    <rect x="679" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.82"/>
+    <rect x="679" y="466" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="679" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.69"/>
+    <rect x="679" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.57"/>
+    <rect x="694" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.55"/>
+    <rect x="694" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.85"/>
+    <rect x="694" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.9"/>
+    <rect x="694" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.82"/>
+    <rect x="694" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.77"/>
+    <rect x="694" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.88"/>
+    <rect x="694" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.73"/>
+    <rect x="709" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.58"/>
+    <rect x="709" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.82"/>
+    <rect x="709" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.9"/>
+    <rect x="709" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.71"/>
+    <rect x="709" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.56"/>
+    <rect x="709" y="481" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="709" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.58"/>
+    <rect x="724" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.63"/>
+    <rect x="724" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.74"/>
+    <rect x="724" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.61"/>
+    <rect x="724" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.8"/>
+    <rect x="724" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.92"/>
+    <rect x="724" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.69"/>
+    <rect x="724" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.72"/>
+    <rect x="739" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="1.0"/>
+    <rect x="739" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.67"/>
+    <rect x="739" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.69"/>
+    <rect x="739" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.84"/>
+    <rect x="739" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.6"/>
+    <rect x="739" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.75"/>
+    <rect x="739" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.99"/>
+    <rect x="754" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.83"/>
+    <rect x="754" y="421" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="754" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.99"/>
+    <rect x="754" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.98"/>
+    <rect x="754" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.78"/>
+    <rect x="754" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.66"/>
+    <rect x="754" y="496" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="769" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.72"/>
+    <rect x="769" y="421" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="769" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.64"/>
+    <rect x="769" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.68"/>
+    <rect x="769" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.65"/>
+    <rect x="769" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.89"/>
+    <rect x="769" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.74"/>
+    <rect x="784" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.81"/>
+    <rect x="784" y="421" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="1.0"/>
+    <rect x="784" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.85"/>
+    <rect x="784" y="451" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="784" y="466" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.8"/>
+    <rect x="784" y="481" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="1.0"/>
+    <rect x="784" y="496" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.67"/>
+    <rect x="799" y="406" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.9"/>
+    <rect x="799" y="421" width="12" height="12" rx="3.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    <rect x="799" y="436" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="0.9"/>
+    <rect x="799" y="451" width="12" height="12" rx="3.2" fill="#2DD4BF" fill-opacity="1.0"/>
+  </g>
+</svg>

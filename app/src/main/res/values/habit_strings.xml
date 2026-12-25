@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared and main screen strings. Turkish: values-tr/habit_strings.xml -->
+<resources>
+    <string name="habit_back">Back</string>
+    <string name="habit_selected">%1$s, selected</string>
+    <string name="habit_on">On</string>
+    <string name="habit_off">Off</string>
+    <string name="habit_cancel">Cancel</string>
+    <string name="habit_ok">OK</string>
+    <string name="habit_save">Save</string>
+    <string name="habit_delete">Delete</string>
+    <string name="habit_settings">Settings</string>
+
+    <!-- Main screen -->
+    <string name="habit_title">Habits</string>
+    <string name="habit_tab_today">Today</string>
+    <string name="habit_tab_stats">Statistics</string>
+    <string name="habit_add">New habit</string>
+    <string name="habit_today_label">Today</string>
+    <string name="habit_yesterday_label">Yesterday</string>
+    <string name="habit_day_progress">%1$d of %2$d done</string>
+    <string name="habit_all_done">All done. Great job!</string>
+    <string name="habit_nothing_today">Nothing planned for this day</string>
+    <string name="habit_section_planned">Planned</string>
+    <string name="habit_section_rest">Not planned today</string>
+    <string name="habit_section_done">Done</string>
+    <string name="habit_future_day">You can\'t mark days in the future</string>
+    <string name="habit_week_progress">%1$d/%2$d this week</string>
+    <string name="habit_count_progress">%1$d/%2$d%3$s</string>
+    <string name="habit_every_day">Every day</string>
+    <string name="habit_weekdays">Weekdays</string>
+    <string name="habit_weekends">Weekends</string>
+    <string name="habit_times_week">%1$d× a week</string>
+    <string name="habit_tap_desc">%1$s. Tap to mark, hold for options</string>
+    <string name="habit_marked">%1$s marked done</string>
+    <string name="habit_unmarked">%1$s unmarked</string>
+    <string name="habit_undo">Undo</string>
+    <string name="habit_reset_day">Reset this day</string>
+    <string name="habit_open_details">Details</string>
+    <string name="habit_edit">Edit</string>
+    <string name="habit_set_amount">Enter amount</string>
+
+    <!-- Empty state -->
+    <string name="habit_empty_title">Start a new habit</string>
+    <string name="habit_empty_sub">Small steps every day add up. Pick a ready one or create your own.</string>
+    <string name="habit_empty_custom">Create my own</string>
+
+    <!-- Statistics tab -->
+    <string name="habit_stats_overview">Overview</string>
+    <string name="habit_stats_heatmap">All habits</string>
+    <string name="habit_stats_heatmap_sub">Last %1$d weeks</string>
+    <string name="habit_stats_less">Less</string>
+    <string name="habit_stats_more">More</string>
+    <string name="habit_stats_today">Today</string>
+    <string name="habit_stats_week">This week</string>
+    <string name="habit_stats_best">Best streak</string>
+    <string name="habit_stats_rate">30-day rate</string>
+    <string name="habit_stats_per_habit">Per habit</string>
+    <string name="habit_stats_week_chart">Last 7 days</string>
+    <string name="habit_stats_empty">Add a habit to see statistics</string>
+    <string name="habit_archived_count">Archived habits (%1$d)</string>
+
+    <!-- Streaks -->
+    <plurals name="habit_streak_days">
+        <item quantity="one">%1$d day streak</item>
+        <item quantity="other">%1$d day streak</item>
+    </plurals>
+    <plurals name="habit_streak_weeks">
+        <item quantity="one">%1$d week streak</item>
+        <item quantity="other">%1$d week streak</item>
+    </plurals>
+    <plurals name="habit_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="habit_weeks">
+        <item quantity="one">%1$d week</item>
+        <item quantity="other">%1$d weeks</item>
+    </plurals>
+
+    <!-- Weekday letters, Monday first -->
+    <string-array name="habit_weekday_short">
+        <item>M</item><item>T</item><item>W</item><item>T</item><item>F</item><item>S</item><item>S</item>
+    </string-array>
+
+    <!-- Ready-made habits -->
+    <string name="habit_tpl_water">Drink water</string>
+    <string name="habit_tpl_water_unit">glasses</string>
+    <string name="habit_tpl_read">Read a book</string>
+    <string name="habit_tpl_exercise">Exercise</string>
+    <string name="habit_tpl_meditate">Meditate</string>
+    <string name="habit_tpl_walk">Go for a walk</string>
+    <string name="habit_tpl_wake">Wake up early</string>
+    <string name="habit_tpl_teeth">Brush teeth</string>
+    <string name="habit_tpl_teeth_unit">times</string>
+    <string name="habit_tpl_vitamin">Take vitamins</string>
+    <string name="habit_tpl_journal">Write a journal</string>
+    <string name="habit_tpl_screen">Less screen time</string>
+    <string name="habit_tpl_healthy">Eat healthy</string>
+    <string name="habit_tpl_sleep">Sleep early</string>
+
+    <!-- Notifications -->
+    <string name="habit_channel_reminders">Habit reminders</string>
+    <string name="habit_channel_reminders_desc">Reminders at the times you set for each habit</string>
+    <string name="habit_notif_not_yet">Not done yet today</string>
+    <string name="habit_notif_progress">%1$d/%2$d%3$s today</string>
+    <string name="habit_notif_done">Done</string>
+    <string name="habit_notif_plus_one">+1</string>
+    <string name="habit_notif_later">In 30 min</string>
+    <string name="habit_notif_permission">Allow notifications to get habit reminders</string>
+    <string name="habit_dlg_hours">Hour</string>
+    <string name="habit_dlg_minutes">Minute</string>
+    <string name="habit_dlg_range">%1$d–%2$d</string>
+</resources>

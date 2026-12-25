@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="habit_detail_current">Güncel seri</string>
+    <string name="habit_detail_best">En iyi seri</string>
+    <string name="habit_detail_rate">Son 30 gün</string>
+    <string name="habit_detail_total">Yapılan gün</string>
+    <string name="habit_detail_total_count">Toplam %1$s</string>
+    <string name="habit_detail_goal">Günde %1$d%2$s</string>
+    <string name="habit_detail_archived">Arşivde</string>
+    <string name="habit_detail_calendar">Takvim</string>
+    <string name="habit_detail_calendar_hint">İşaretlemek ya da değiştirmek için bir güne dokun</string>
+    <string name="habit_detail_prev">Önceki ay</string>
+    <string name="habit_detail_next">Sonraki ay</string>
+    <string name="habit_detail_this_week">Bu hafta</string>
+    <string name="habit_detail_note">Not</string>
+    <string name="habit_detail_reminders">Hatırlatmalar: %1$s</string>
+    <string name="habit_detail_heatmap_desc">Son %1$d haftanın ısı haritası: %2$d gün tamam, %3$d gün kısmen</string>
+</resources>

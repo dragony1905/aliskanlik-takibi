@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="habit_detail_current">Current streak</string>
+    <string name="habit_detail_best">Best streak</string>
+    <string name="habit_detail_rate">Last 30 days</string>
+    <string name="habit_detail_total">Times done</string>
+    <string name="habit_detail_total_count">Total %1$s</string>
+    <string name="habit_detail_goal">%1$d%2$s a day</string>
+    <string name="habit_detail_archived">Archived</string>
+    <string name="habit_detail_calendar">Calendar</string>
+    <string name="habit_detail_calendar_hint">Tap a day to mark it or change it</string>
+    <string name="habit_detail_prev">Previous month</string>
+    <string name="habit_detail_next">Next month</string>
+    <string name="habit_detail_this_week">This week</string>
+    <string name="habit_detail_note">Note</string>
+    <string name="habit_detail_reminders">Reminders: %1$s</string>
+    <string name="habit_detail_heatmap_desc">Heat map of the last %1$d weeks: %2$d days fully done, %3$d days partly done</string>
+</resources>

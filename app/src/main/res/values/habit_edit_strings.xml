@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit habit screen. Turkish: values-tr/habit_edit_strings.xml -->
+<resources>
+    <string name="habit_edit_new">New habit</string>
+    <string name="habit_edit_edit">Edit habit</string>
+    <string name="habit_edit_name_hint">e.g. Read 10 pages</string>
+    <string name="habit_edit_name_needed">Give the habit a name</string>
+    <string name="habit_edit_section_icon">Icon and color</string>
+    <string name="habit_edit_section_frequency">How often</string>
+    <string name="habit_edit_section_goal">Daily goal</string>
+    <string name="habit_edit_section_reminder">Reminder</string>
+    <string name="habit_edit_section_note">Note</string>
+    <string name="habit_edit_freq_daily">Every day</string>
+    <string name="habit_edit_freq_days">Some days</string>
+    <string name="habit_edit_freq_weekly">Weekly</string>
+    <string name="habit_edit_freq_hint_daily">Planned for every day of the week.</string>
+    <string name="habit_edit_freq_hint_days">Only on the days you pick. Other days don\'t break your streak.</string>
+    <string name="habit_edit_freq_hint_weekly">Any days you like, %1$d times a week (Monday to Sunday).</string>
+    <string name="habit_edit_perweek">%1$d×</string>
+    <string name="habit_edit_goal_custom">Custom</string>
+    <string name="habit_edit_goal_title">Times a day</string>
+    <string name="habit_edit_goal_hint_one">Done with one tap.</string>
+    <string name="habit_edit_goal_hint_many">Done when you reach %1$d. Each tap adds one.</string>
+    <string name="habit_edit_unit_hint">Unit (optional): glasses, pages, minutes…</string>
+    <string name="habit_edit_reminders">Remind me</string>
+    <string name="habit_edit_add_time">+ Add time</string>
+    <string name="habit_edit_time_title">Reminder time</string>
+    <string name="habit_edit_time_desc">Reminder at %1$s. Tap to change, hold to remove</string>
+    <string name="habit_edit_notif_off">Notifications are off for this app. Tap to turn them on.</string>
+    <string name="habit_edit_note_hint">Why does this habit matter to you? (optional)</string>
+    <string name="habit_edit_archive">Archive habit</string>
+    <string name="habit_edit_archive_sub">Hidden from today, history is kept</string>
+    <string name="habit_edit_restore">Restore habit</string>
+    <string name="habit_edit_delete">Delete habit</string>
+    <string name="habit_edit_delete_title">Delete this habit?</string>
+    <string name="habit_edit_delete_msg">%1$s and all of its history will be deleted. This can\'t be undone.</string>
+    <string name="habit_edit_emoji_desc">Icon %1$s</string>
+    <string name="habit_edit_color_desc">Color %1$d</string>
+</resources>

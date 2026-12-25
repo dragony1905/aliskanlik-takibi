@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="habit_back">Geri</string>
+    <string name="habit_selected">%1$s, seçili</string>
+    <string name="habit_on">Açık</string>
+    <string name="habit_off">Kapalı</string>
+    <string name="habit_cancel">Vazgeç</string>
+    <string name="habit_ok">Tamam</string>
+    <string name="habit_save">Kaydet</string>
+    <string name="habit_delete">Sil</string>
+    <string name="habit_settings">Ayarlar</string>
+
+    <string name="habit_title">Alışkanlıklar</string>
+    <string name="habit_tab_today">Bugün</string>
+    <string name="habit_tab_stats">İstatistik</string>
+    <string name="habit_add">Yeni alışkanlık</string>
+    <string name="habit_today_label">Bugün</string>
+    <string name="habit_yesterday_label">Dün</string>
+    <string name="habit_day_progress">%2$d alışkanlıktan %1$d tamam</string>
+    <string name="habit_all_done">Hepsi tamam. Harika gidiyorsun!</string>
+    <string name="habit_nothing_today">Bu gün için planlı alışkanlık yok</string>
+    <string name="habit_section_planned">Planlı</string>
+    <string name="habit_section_rest">Bugün planlı değil</string>
+    <string name="habit_section_done">Tamamlanan</string>
+    <string name="habit_future_day">İleri tarihli günler işaretlenemez</string>
+    <string name="habit_week_progress">Bu hafta %1$d/%2$d</string>
+    <string name="habit_count_progress">%1$d/%2$d%3$s</string>
+    <string name="habit_every_day">Her gün</string>
+    <string name="habit_weekdays">Hafta içi</string>
+    <string name="habit_weekends">Hafta sonu</string>
+    <string name="habit_times_week">Haftada %1$d kez</string>
+    <string name="habit_tap_desc">%1$s. İşaretlemek için dokun, seçenekler için basılı tut</string>
+    <string name="habit_marked">%1$s tamamlandı</string>
+    <string name="habit_unmarked">%1$s işareti kaldırıldı</string>
+    <string name="habit_undo">Geri al</string>
+    <string name="habit_reset_day">Bu günü sıfırla</string>
+    <string name="habit_open_details">Ayrıntılar</string>
+    <string name="habit_edit">Düzenle</string>
+    <string name="habit_set_amount">Miktarı yaz</string>
+
+    <string name="habit_empty_title">Yeni bir alışkanlık başlat</string>
+    <string name="habit_empty_sub">Her gün küçük adımlar büyük fark yaratır. Hazır birini seç ya da kendin oluştur.</string>
+    <string name="habit_empty_custom">Kendim oluşturayım</string>
+
+    <string name="habit_stats_overview">Genel bakış</string>
+    <string name="habit_stats_heatmap">Tüm alışkanlıklar</string>
+    <string name="habit_stats_heatmap_sub">Son %1$d hafta</string>
+    <string name="habit_stats_less">Az</string>
+    <string name="habit_stats_more">Çok</string>
+    <string name="habit_stats_today">Bugün</string>
+    <string name="habit_stats_week">Bu hafta</string>
+    <string name="habit_stats_best">En iyi seri</string>
+    <string name="habit_stats_rate">30 günlük başarı</string>
+    <string name="habit_stats_per_habit">Alışkanlık bazında</string>
+    <string name="habit_stats_week_chart">Son 7 gün</string>
+    <string name="habit_stats_empty">İstatistik görmek için bir alışkanlık ekle</string>
+    <string name="habit_archived_count">Arşivlenenler (%1$d)</string>
+
+    <plurals name="habit_streak_days">
+        <item quantity="one">%1$d günlük seri</item>
+        <item quantity="other">%1$d günlük seri</item>
+    </plurals>
+    <plurals name="habit_streak_weeks">
+        <item quantity="one">%1$d haftalık seri</item>
+        <item quantity="other">%1$d haftalık seri</item>
+    </plurals>
+    <plurals name="habit_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="habit_weeks">
+        <item quantity="one">%1$d hafta</item>
+        <item quantity="other">%1$d hafta</item>
+    </plurals>
+
+    <string-array name="habit_weekday_short">
+        <item>Pt</item><item>Sa</item><item>Ça</item><item>Pe</item><item>Cu</item><item>Ct</item><item>Pz</item>
+    </string-array>
+
+    <string name="habit_tpl_water">Su iç</string>
+    <string name="habit_tpl_water_unit">bardak</string>
+    <string name="habit_tpl_read">Kitap oku</string>
+    <string name="habit_tpl_exercise">Spor yap</string>
+    <string name="habit_tpl_meditate">Meditasyon</string>
+    <string name="habit_tpl_walk">Yürüyüş yap</string>
+    <string name="habit_tpl_wake">Erken kalk</string>
+    <string name="habit_tpl_teeth">Diş fırçala</string>
+    <string name="habit_tpl_teeth_unit">kez</string>
+    <string name="habit_tpl_vitamin">Vitamin al</string>
+    <string name="habit_tpl_journal">Günlük yaz</string>
+    <string name="habit_tpl_screen">Ekran süresini azalt</string>
+    <string name="habit_tpl_healthy">Sağlıklı beslen</string>
+    <string name="habit_tpl_sleep">Erken yat</string>
+
+    <string name="habit_channel_reminders">Alışkanlık hatırlatmaları</string>
+    <string name="habit_channel_reminders_desc">Her alışkanlık için seçtiğin saatlerde hatırlatma</string>
+    <string name="habit_notif_not_yet">Bugün henüz yapılmadı</string>
+    <string name="habit_notif_progress">Bugün %1$d/%2$d%3$s</string>
+    <string name="habit_notif_done">Yapıldı</string>
+    <string name="habit_notif_plus_one">+1</string>
+    <string name="habit_notif_later">30 dk sonra</string>
+    <string name="habit_notif_permission">Hatırlatma alabilmek için bildirimlere izin ver</string>
+    <string name="habit_dlg_hours">Saat</string>
+    <string name="habit_dlg_minutes">Dakika</string>
+    <string name="habit_dlg_range">%1$d–%2$d</string>
+</resources>

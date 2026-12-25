@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="habit_edit_new">Yeni alışkanlık</string>
+    <string name="habit_edit_edit">Alışkanlığı düzenle</string>
+    <string name="habit_edit_name_hint">ör. 10 sayfa kitap oku</string>
+    <string name="habit_edit_name_needed">Alışkanlığa bir ad ver</string>
+    <string name="habit_edit_section_icon">Simge ve renk</string>
+    <string name="habit_edit_section_frequency">Ne sıklıkla</string>
+    <string name="habit_edit_section_goal">Günlük hedef</string>
+    <string name="habit_edit_section_reminder">Hatırlatma</string>
+    <string name="habit_edit_section_note">Not</string>
+    <string name="habit_edit_freq_daily">Her gün</string>
+    <string name="habit_edit_freq_days">Belirli günler</string>
+    <string name="habit_edit_freq_weekly">Haftalık</string>
+    <string name="habit_edit_freq_hint_daily">Haftanın her günü planlı.</string>
+    <string name="habit_edit_freq_hint_days">Sadece seçtiğin günler. Diğer günler serini bozmaz.</string>
+    <string name="habit_edit_freq_hint_weekly">İstediğin günlerde, haftada %1$d kez (pazartesiden pazara).</string>
+    <string name="habit_edit_perweek">%1$d×</string>
+    <string name="habit_edit_goal_custom">Özel</string>
+    <string name="habit_edit_goal_title">Günde kaç kez</string>
+    <string name="habit_edit_goal_hint_one">Tek dokunuşla tamamlanır.</string>
+    <string name="habit_edit_goal_hint_many">%1$d olunca tamamlanır. Her dokunuş bir ekler.</string>
+    <string name="habit_edit_unit_hint">Birim (isteğe bağlı): bardak, sayfa, dakika…</string>
+    <string name="habit_edit_reminders">Bana hatırlat</string>
+    <string name="habit_edit_add_time">+ Saat ekle</string>
+    <string name="habit_edit_time_title">Hatırlatma saati</string>
+    <string name="habit_edit_time_desc">Saat %1$s hatırlatma. Değiştirmek için dokun, kaldırmak için basılı tut</string>
+    <string name="habit_edit_notif_off">Bu uygulamanın bildirimleri kapalı. Açmak için dokun.</string>
+    <string name="habit_edit_note_hint">Bu alışkanlık senin için neden önemli? (isteğe bağlı)</string>
+    <string name="habit_edit_archive">Alışkanlığı arşivle</string>
+    <string name="habit_edit_archive_sub">Bugün listesinden kalkar, geçmişi saklanır</string>
+    <string name="habit_edit_restore">Arşivden çıkar</string>
+    <string name="habit_edit_delete">Alışkanlığı sil</string>
+    <string name="habit_edit_delete_title">Bu alışkanlık silinsin mi?</string>
+    <string name="habit_edit_delete_msg">%1$s ve tüm geçmişi silinecek. Bu geri alınamaz.</string>
+    <string name="habit_edit_emoji_desc">Simge %1$s</string>
+    <string name="habit_edit_color_desc">Renk %1$d</string>
+</resources>
