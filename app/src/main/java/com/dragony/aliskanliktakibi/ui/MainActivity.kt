@@ -840,10 +840,12 @@ class MainActivity : HabitBaseActivity(), HabitStore.Listener {
             text = pct(s.rate30)
             gravity = Gravity.END
             fontFeatureSettings = "tnum"
-        })
+            maxLines = 1
+        }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         right.addView(text(12f, R.font.inter_medium, R.attr.habit_textMuted).apply {
             text = "🔥 " + s.currentStreak
             gravity = Gravity.END
+            maxLines = 1
             layoutParams = lp(w = ViewGroup.LayoutParams.WRAP_CONTENT, top = 4)
         })
         row.addView(right)

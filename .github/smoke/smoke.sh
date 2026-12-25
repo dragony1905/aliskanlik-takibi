@@ -15,11 +15,11 @@ tapt() {
   local b
   b=$(adb shell cat /sdcard/ui.xml | python3 -c "
 import sys,re
-s=sys.stdin.read(); t=sys.argv[1]
+s=sys.stdin.read(); ts=sys.argv[1].split('|')
 for m in re.finditer(r'<node [^>]*>', s):
     n=m.group(0)
     tx=re.search(r' text=\"([^\"]*)\"', n); cd=re.search(r'content-desc=\"([^\"]*)\"', n)
-    if (tx and t in tx.group(1)) or (cd and t in cd.group(1)):
+    if any((tx and t in tx.group(1)) or (cd and t in cd.group(1)) for t in ts):
         b=re.search(r'bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]\"', n)
         if b:
             x1,y1,x2,y2=map(int,b.groups()); print((x1+x2)//2,(y1+y2)//2); break
@@ -31,7 +31,7 @@ for m in re.finditer(r'<node [^>]*>', s):
 tapscroll() {
   for i in 1 2 3 4 5 6; do
     adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
-    if adb shell cat /sdcard/ui.xml | grep -q "$1"; then tapt "$1"; return; fi
+    if adb shell cat /sdcard/ui.xml | grep -qE "$1"; then tapt "$1"; return; fi
     adb shell input swipe 160 500 160 300 400; sleep 1
   done
   echo "not found: $1" >> $OUT/steps.txt
@@ -118,9 +118,9 @@ done
 
 # 3) One-tap check on the main screen (yes/no habit and counted habit)
 adb shell am start -W -n $P/.ui.MainActivity >> $OUT/steps.txt 2>&1; sleep 3
-tapt "Kitap oku. İşaretlemek"; sleep 1
-tapt "Su iç. İşaretlemek"; sleep 1
-tapt "Su iç. İşaretlemek"; shot 13-after-taps 2
+tapt "Kitap oku. İşaretlemek|Kitap oku. Tap"; sleep 1
+tapt "Su iç. İşaretlemek|Su iç. Tap"; sleep 1
+tapt "Su iç. İşaretlemek|Su iç. Tap"; shot 13-after-taps 2
 dump 13-after-taps
 # hold on the counted habit's check: number dialog, type a value
 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
@@ -130,7 +130,7 @@ import sys,re
 s=sys.stdin.read()
 for m in re.finditer(r'<node [^>]*>', s):
     n=m.group(0)
-    if 'Su iç. İşaretlemek' in n:
+    if 'Su iç. İşaretlemek' in n or 'Su iç. Tap' in n:
         b=re.search(r'bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]\"', n); x1,y1,x2,y2=map(int,b.groups()); print((x1+x2)//2,(y1+y2)//2); break
 ")
 [ -n "$B" ] && adb shell input swipe $B $B 900
@@ -149,18 +149,18 @@ adb shell input text "Yuruyus"
 dump 16-edit-typed
 shot 17-edit-typed 1
 adb shell input keyevent 66; sleep 1
-tapscroll "Özel"; shot 18-goal-dialog 2
+tapscroll "Özel|Custom"; shot 18-goal-dialog 2
 adb shell input text 12; dump 18-goal-dialog
-adb shell input keyevent 66; sleep 1
+tapt "Tamam|OK"; sleep 1
 shot 18b-goal-set 1
-tapscroll "Bana hatırlat"; sleep 1
+tapscroll "Bana hatırlat|Remind me"; sleep 1
 shot 19-edit-reminders 2
-tapscroll "Saat ekle"; shot 20-time-dialog 2
+tapscroll "Saat ekle|Add time"; shot 20-time-dialog 2
 adb shell input text 1830; dump 20-time-dialog
-adb shell input keyevent 66; sleep 1
+tapt "Tamam|OK"; sleep 1
 shot 21-edit-bottom 2
 for i in 1 2 3 4 5; do adb shell input swipe 160 150 160 600 200; done; sleep 1
-tapt "Kaydet"; sleep 2
+tapt "Kaydet|Save"; sleep 2
 shot 22-after-save 2
 dump 22-after-save
 
@@ -168,7 +168,7 @@ dump 22-after-save
 adb shell am start -W -n $P/.ui.EditHabitActivity --es habit_id h2 >> $OUT/steps.txt 2>&1; sleep 3
 adb shell input swipe 160 560 160 60 200; adb shell input swipe 160 560 160 60 200; adb shell input swipe 160 560 160 60 200
 shot 23-edit-existing 2
-tapt "Alışkanlığı sil"; shot 24-delete-dialog 2
+tapscroll "Alışkanlığı sil|Delete habit"; shot 24-delete-dialog 2
 adb shell input keyevent 4
 adb shell am force-stop $P
 
